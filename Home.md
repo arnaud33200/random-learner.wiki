@@ -11,7 +11,13 @@ two type of screen:
 ## version 1
 * top down random card for all the dict
 * random on top/down to guess.
-* infinite
+* infinite exercise
+* one dict: verb
+
+# version 2
+* menu option to switch between view
+
+# version 3
 
 # Process
 
