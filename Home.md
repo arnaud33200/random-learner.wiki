@@ -38,10 +38,10 @@ two type of screen:
 # Hypotheses & Question
 
 3 stage or learning: 
-** 1) begin (0% - 5%): first time, never saw any before
-** 2) discover (5% - 60%): little familiarize, know some of them
-** 3) improve (60% - 95%): half is know almost perfectly, need to pratice the otherone
-** 4) perfection (95% - 100%): solid bases, discover new difficult word little by little
+* 1) begin (0% - 5%): first time, never saw any before
+* 2) discover (5% - 60%): little familiarize, know some of them
+* 3) improve (60% - 95%): half is know almost perfectly, need to pratice the otherone
+* 4) perfection (95% - 100%): solid bases, discover new difficult word little by little
 
 there are many way to learn and remember new things. each learning stage has a best match with a quizz
 * best for begin: full random card: tap to reveal one by one, try to remember some
