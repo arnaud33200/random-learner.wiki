@@ -33,6 +33,10 @@ two type of screen:
 * dict are two big, better to divide in part1, part2, ... create small exercises and easy to repeat
 * user should know know is final score (correct / bad)
 * some option should be avaible only after he finish: redo bad answer
+* 3 stage or learning: 
+** discover: first time, familiarize with new word
+** practice: exercice to remember word
+** perfectionate: already has solid bases, discover new difficult word little by little
 
 # Question
 
