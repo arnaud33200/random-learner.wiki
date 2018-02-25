@@ -1,32 +1,29 @@
-# random-learner
+= random-learner =
 
 Android App to leaner / memorize anything.
 The current app has japanese dict (Verbs, Adjectives, Iraganas) instanciated directly in the app.
 two type of screen:
-* top dow card:
-* 2 answer quiz:
 
-# Version
+{|
+! Hfdsf
+! dffds
+! dsfds
+! dsfds
+|-
+| [[Image:https://i.imgur.com/jlI7KBp.jpg]]
+| fdsfdsf
+| dfsfdsfsd
+| fdsfdsfsd
+|}
 
-## version 1
-* top down random card for all the dict
-* random on top/down to guess.
-* infinite exercise
-* one dict: verb
-
-# version 2
-* menu option to switch between view
-
-# version 3
-
-# Process
+= Process =
 
 * select a type of quizz (card, 2 answer, ...)
 * select a dict (verb, adj, iragana, katana)
 * answer all the question
 * score screen: result and 2 option: do again or redo bad answer
 
-# Notes
+= Notes =
 
 * question --> (1 or *) answers
 * total random to learn all the word
@@ -34,8 +31,7 @@ two type of screen:
 * user should know know is final score (correct / bad)
 * some option should be avaible only after he finish: redo bad answer
 
-
-# Hypotheses & Question
+= Hypotheses & Question =
 
 3 stage or learning: 
 * 1) begin (0% - 5%): first time, never saw any before
