@@ -5,15 +5,15 @@ The current app has japanese dict (Verbs, Adjectives, Iraganas) instanciated dir
 two type of screen:
 
 {|
-! Hfdsf
-! dffds
-! dsfds
-! dsfds
+! Top Down
+! Slider Button
+! List
+! Side Matcher
 |-
-| [[Image:https://i.imgur.com/jlI7KBp.jpg]]
-| fdsfdsf
-| dfsfdsfsd
-| fdsfdsfsd
+| <img src="https://i.imgur.com/KnFmYkg.jpg"/>
+| <img src="https://i.imgur.com/ZY3edXj.jpg"/>
+| <img src="https://i.imgur.com/LDs7tw0.jpg"/>
+| <img src="https://i.imgur.com/SvsoiAl.jpg"/>
 |}
 
 = Process =
