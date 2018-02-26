@@ -50,3 +50,11 @@ question
 ** hypothese: separate by difficulties and useful
 * no part 1 or 2, just max limit for each exercise (ex: 40)
 ** hypothese: small number is prefered, better to do a quick exercise quickly without being interupted
+
+= User Testing =
+
+feedback got for some small test on the fly: user use it for 1 minutes without instruction
+* match screen: not naturel to drag an answer to another one
+* match screen: doesn't know what to do
+* screen title "Katakana" thought was the name of the app
+
