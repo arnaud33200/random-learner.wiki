@@ -57,4 +57,7 @@ feedback got for some small test on the fly: user use it for 1 minutes without i
 * match screen: not naturel to drag an answer to another one
 * match screen: doesn't know what to do
 * screen title "Katakana" thought was the name of the app
+* Sad to not be able to do the last match
+* Not clear if fail or success during the match
+* Round corner would feel more safe when match, scare to touch the bottom one by accident
 
